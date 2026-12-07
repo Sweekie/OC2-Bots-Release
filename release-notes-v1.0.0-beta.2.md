@@ -8,7 +8,7 @@ Changes in v1.0.0-beta.2 (public build):
 
 Install / upgrade:
 
-- Add the custom source in OC2 MOD Manager to install and update in one click: https://raw.githubusercontent.com/Sweekie/OC2-Bots-Release/main/oc2-bots.toml
+- Full instructions are in the included README.html.
 - Manual install: put OC2.Bots.dll, OC2Carnival57.dll and README.html flat into the game's BepInEx/plugins folder.
 - Requires BepInEx 5.4.23.1. Restart the game after updating.
 
@@ -22,7 +22,7 @@ Install / upgrade:
 
 Installieren / Aktualisieren:
 
-- In OC2 MOD Manager eine benutzerdefinierte Quelle hinzufügen, dann mit einem Klick installieren und aktualisieren: https://raw.githubusercontent.com/Sweekie/OC2-Bots-Release/main/oc2-bots.toml
+- Vollständige Anweisungen finden Sie in der mitgelieferten README.html.
 - Manuell: OC2.Bots.dll, OC2Carnival57.dll und README.html direkt in den Ordner BepInEx/plugins des Spiels legen.
 - Benötigt BepInEx 5.4.23.1. Nach dem Update das Spiel neu starten.
 
@@ -36,7 +36,7 @@ Modifications dans v1.0.0-beta.2 (version publique) :
 
 Installation / mise à jour :
 
-- Ajoutez la source personnalisée dans OC2 MOD Manager pour installer et mettre à jour en un clic : https://raw.githubusercontent.com/Sweekie/OC2-Bots-Release/main/oc2-bots.toml
+- Les instructions complètes sont dans le README.html fourni.
 - Installation manuelle : placez OC2.Bots.dll, OC2Carnival57.dll et README.html directement dans le dossier BepInEx/plugins du jeu.
 - Nécessite BepInEx 5.4.23.1. Redémarrez le jeu après la mise à jour.
 
@@ -50,7 +50,7 @@ Modifiche in v1.0.0-beta.2 (versione pubblica):
 
 Installazione / aggiornamento:
 
-- Aggiungi la sorgente personalizzata in OC2 MOD Manager per installare e aggiornare con un clic: https://raw.githubusercontent.com/Sweekie/OC2-Bots-Release/main/oc2-bots.toml
+- Le istruzioni complete sono nel README.html incluso.
 - Installazione manuale: inserisci OC2.Bots.dll, OC2Carnival57.dll e README.html direttamente nella cartella BepInEx/plugins del gioco.
 - Richiede BepInEx 5.4.23.1. Riavvia il gioco dopo l'aggiornamento.
 
@@ -64,7 +64,7 @@ v1.0.0-beta.2 변경 사항(공개판):
 
 설치 / 업데이트:
 
-- OC2 MOD 관리자에서 사용자 지정 소스를 추가하면 한 번의 클릭으로 설치·업데이트할 수 있습니다: https://raw.githubusercontent.com/Sweekie/OC2-Bots-Release/main/oc2-bots.toml
+- 자세한 설명은 포함된 README.html을 참고하세요.
 - 수동 설치: 압축 파일의 OC2.Bots.dll, OC2Carnival57.dll, README.html 세 파일을 게임의 BepInEx/plugins 폴더에 그대로 넣으세요.
 - BepInEx 5.4.23.1이 필요합니다. 업데이트 후 게임을 다시 시작하세요.
 
@@ -78,7 +78,7 @@ Cambios en v1.0.0-beta.2 (versión pública):
 
 Instalación / actualización:
 
-- Añade la fuente personalizada en OC2 MOD Manager para instalar y actualizar con un clic: https://raw.githubusercontent.com/Sweekie/OC2-Bots-Release/main/oc2-bots.toml
+- Las instrucciones completas están en el README.html incluido.
 - Instalación manual: coloca OC2.Bots.dll, OC2Carnival57.dll y README.html directamente en la carpeta BepInEx/plugins del juego.
 - Requiere BepInEx 5.4.23.1. Reinicia el juego después de actualizar.
 
@@ -92,7 +92,7 @@ Instalación / actualización:
 
 安装与升级：
 
-- 通过 OC2 MOD 管理器添加自定义源后可一键安装／更新；源地址：https://raw.githubusercontent.com/Sweekie/OC2-Bots-Release/main/oc2-bots.toml
+- 完整说明见包内 README.html。
 - 手动安装：把压缩包里的 OC2.Bots.dll、OC2Carnival57.dll、README.html 三个文件平铺放入游戏的 BepInEx/plugins 目录。
 - 需要 BepInEx 5.4.23.1；更新后请重启游戏。
 
@@ -106,7 +106,7 @@ Instalación / actualización:
 
 安裝與升級：
 
-- 透過 OC2 MOD 管理器加入自訂來源即可一鍵安裝／更新；來源網址：https://raw.githubusercontent.com/Sweekie/OC2-Bots-Release/main/oc2-bots.toml
+- 完整說明見包內 README.html。
 - 手動安裝：把壓縮檔內的 OC2.Bots.dll、OC2Carnival57.dll、README.html 三個檔案平鋪放進遊戲的 BepInEx/plugins 目錄。
 - 需要 BepInEx 5.4.23.1；更新後請重新啟動遊戲。
 
@@ -120,7 +120,7 @@ Instalación / actualización:
 
 Установка / обновление:
 
-- Добавьте пользовательский источник в OC2 MOD Manager, чтобы устанавливать и обновлять мод в один клик: https://raw.githubusercontent.com/Sweekie/OC2-Bots-Release/main/oc2-bots.toml
+- Полные инструкции находятся во вложенном README.html.
 - Ручная установка: положите OC2.Bots.dll, OC2Carnival57.dll и README.html прямо в папку BepInEx/plugins игры.
 - Требуется BepInEx 5.4.23.1. После обновления перезапустите игру.
 
@@ -134,7 +134,7 @@ v1.0.0-beta.2 の変更点（公開版）：
 
 インストール／更新：
 
-- OC2 MOD マネージャーにカスタムソースを追加すると、ワンクリックでインストール・更新できます：https://raw.githubusercontent.com/Sweekie/OC2-Bots-Release/main/oc2-bots.toml
+- 詳細は同梱の README.html を参照してください。
 - 手動インストール：Zip 内の OC2.Bots.dll、OC2Carnival57.dll、README.html の 3 ファイルをゲームの BepInEx/plugins フォルダーに直接配置してください。
 - BepInEx 5.4.23.1 が必要です。更新後はゲームを再起動してください。
 
@@ -148,7 +148,7 @@ Zmiany w v1.0.0-beta.2 (publiczna wersja):
 
 Instalacja / aktualizacja:
 
-- Dodaj własne źródło w OC2 MOD Manager, aby instalować i aktualizować jednym kliknięciem: https://raw.githubusercontent.com/Sweekie/OC2-Bots-Release/main/oc2-bots.toml
+- Pełne instrukcje znajdują się w dołączonym README.html.
 - Instalacja ręczna: umieść OC2.Bots.dll, OC2Carnival57.dll i README.html bezpośrednio w folderze BepInEx/plugins gry.
 - Wymaga BepInEx 5.4.23.1. Po aktualizacji zrestartuj grę.
 
@@ -162,6 +162,6 @@ Alterações em v1.0.0-beta.2 (versão pública):
 
 Instalação / atualização:
 
-- Adicione a fonte personalizada no OC2 MOD Manager para instalar e atualizar com um clique: https://raw.githubusercontent.com/Sweekie/OC2-Bots-Release/main/oc2-bots.toml
+- As instruções completas estão no README.html incluído.
 - Instalação manual: coloque OC2.Bots.dll, OC2Carnival57.dll e README.html diretamente na pasta BepInEx/plugins do jogo.
 - Requer BepInEx 5.4.23.1. Reinicie o jogo após atualizar.
