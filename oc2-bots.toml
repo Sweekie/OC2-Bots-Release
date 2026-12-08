@@ -19,7 +19,7 @@ name_i18n.en = "OC2 Bots"
 group_i18n.zh-CN = "机器人"
 group_i18n.en = "Bots"
 note_i18n.zh-CN = "马戏团3-4 2&3号位智能机器人"
-note_i18n.en = "Smart bot for Circus 3-4, slots 2 & 3"
+note_i18n.en = "Smart bot for CoC 3-4, slots 2 & 3"
 
 [[repositories.asset_rules]]
 type = "regex"
