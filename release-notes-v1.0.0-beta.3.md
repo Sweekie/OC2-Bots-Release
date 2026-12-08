@@ -3,9 +3,6 @@
 Changes in v1.0.0-beta.3 (public build):
 
 - Fixed an issue where slot 2 failed to throw the second set of flour and eggs.
-- (Experimental) Added the "Good 3-Player Menu", a fixed subset of the vanilla menu. See "About menus" in the included README.html.
-- Improved slot 3's plate-switch interruption logic: a plate placed in the middle is no longer treated as a pot carrier in some cases. The bot now expects the player to combine plates, unless a plate has already been set down and is not in the middle.
-- Fixed a rare 4-player issue where the bot immediately picked up a plate it had just put down and got stuck.
 
 Install / upgrade:
 
@@ -18,9 +15,6 @@ Install / upgrade:
 Änderungen in v1.0.0-beta.3 (öffentliche Version):
 
 - Behoben: Platz 2 warf das zweite Set aus Mehl und Eiern nicht.
-- (Experimentell) Neues „Gutes Menü für 3 Spieler“: eine feste Teilmenge des Originalmenüs. Details unter „Über Menüs“ in der mitgelieferten README.html.
-- Verbesserte Unterbrechungslogik beim Tellerwechsel von Platz 3: Ein in der Mitte liegender Teller wird in manchen Fällen nicht mehr als Unterlage für den Topf behandelt. Der Bot erwartet nun, dass Spieler Teller zusammenführen, außer ein Teller wurde bereits abgelegt und liegt nicht in der Mitte.
-- Behoben: Bei 4 Spielern konnte der Bot einen gerade abgelegten Teller selten sofort wieder aufnehmen und blieb hängen.
 
 Installieren / Aktualisieren:
 
@@ -33,9 +27,6 @@ Installieren / Aktualisieren:
 Modifications dans v1.0.0-beta.3 (version publique) :
 
 - Correction d'un problème où le poste 2 ne jetait pas le deuxième lot de farine et d'œufs.
-- (Expérimental) Ajout du « bon menu à 3 joueurs », un sous-ensemble fixe du menu d'origine. Voir « À propos des menus » dans le README.html fourni.
-- Amélioration de la logique d'interruption du changement d'assiette au poste 3 : dans certains cas, une assiette placée au centre n'est plus traitée comme support de la casserole. Le bot anticipe désormais que le joueur va regrouper les assiettes, sauf si une assiette a déjà été posée et n'est pas au centre.
-- Correction d'un cas rare où, à 4 joueurs, le bot reprenait immédiatement une assiette qu'il venait de poser et restait bloqué.
 
 Installation / mise à jour :
 
@@ -48,9 +39,6 @@ Installation / mise à jour :
 Modifiche in v1.0.0-beta.3 (versione pubblica):
 
 - Corretto un problema per cui il posto 2 non lanciava la seconda serie di farina e uova.
-- (Sperimentale) Aggiunto il "buon menu a 3 giocatori", un sottoinsieme fisso del menu originale. Vedi "Informazioni sui menu" nel README.html incluso.
-- Migliorata la logica di interruzione del cambio piatto per il posto 3: in alcuni casi un piatto al centro non viene più trattato come supporto per la pentola. Il bot ora si aspetta che il giocatore unisca i piatti, a meno che un piatto non sia già stato posato e non sia al centro.
-- Corretto un raro caso in cui, con 4 giocatori, il bot riprendeva subito un piatto appena posato e si bloccava.
 
 Installazione / aggiornamento:
 
@@ -63,9 +51,6 @@ Installazione / aggiornamento:
 v1.0.0-beta.3 변경 사항(공개판):
 
 - 2번 자리가 두 번째 밀가루·계란 세트를 던지지 않던 문제를 수정했습니다.
-- (실험) '3인용 좋은 메뉴'를 추가했습니다. 원본 메뉴의 고정된 부분 집합이며, 자세한 내용은 포함된 README.html의 '메뉴 정보'를 참고하세요.
-- 3번 자리의 접시 교체 중단 로직을 개선했습니다. 중간에 놓인 접시가 어떤 상황에서는 더 이상 냄비 받침으로 취급되지 않습니다. 이제 봇은 플레이어가 접시를 합칠 것으로 예측하지만, 접시가 이미 내려놓여 있고 중간이 아닌 경우는 예외입니다.
-- 4인 게임에서 봇이 방금 내려놓은 접시를 드물게 즉시 다시 집어 멈추는 문제를 수정했습니다.
 
 설치 / 업데이트:
 
@@ -78,9 +63,6 @@ v1.0.0-beta.3 변경 사항(공개판):
 Cambios en v1.0.0-beta.3 (versión pública):
 
 - Corregido un problema por el que el puesto 2 no lanzaba el segundo juego de harina y huevos.
-- (Experimental) Se añade el «buen menú para 3 jugadores», un subconjunto fijo del menú original. Consulta «Acerca de los menús» en el README.html incluido.
-- Se mejora la lógica de interrupción al cambiar de plato en el puesto 3: en algunos casos, un plato colocado en el centro ya no se trata como soporte de la olla. El bot ahora prevé que el jugador va a juntar platos, salvo que ya se haya dejado uno y no esté en el centro.
-- Se corrige un caso poco frecuente en partidas de 4 jugadores en el que el bot volvía a coger de inmediato un plato que acababa de dejar y se quedaba bloqueado.
 
 Instalación / actualización:
 
@@ -93,9 +75,6 @@ Instalación / actualización:
 本次更新（v1.0.0-beta.3，公开版）：
 
 - 修复了2号位不扔第二套鸡蛋面粉的问题。
-- （实验）新增“三麻好菜单”。菜单是游戏原版菜单的一个固定子集，详见包内 README.html 的“关于菜单”。
-- 优化 3 号位切皮中断逻辑：放在中间的皮在某些情况下不再当作接锅载体；机器人会预判玩家合皮，除非盘子已经放下且没放在中间。
-- 修复 4 人局中机器人留皮偶发“放下后立即拿起”并卡住的问题。
 
 安装与升级：
 
@@ -108,9 +87,6 @@ Instalación / actualización:
 本次更新（v1.0.0-beta.3，公開版）：
 
 - 修復了2號位不扔第二套雞蛋麵粉的問題。
-- （實驗）新增「三麻好菜單」。菜單是遊戲原版菜單的一個固定子集，詳見包內 README.html 的「關於菜單」。
-- 優化 3 號位切皮中斷邏輯：放在中間的皮在某些情況下不再當作接鍋載體；機器人會預判玩家合皮，除非盤子已經放下且沒放在中間。
-- 修復 4 人局中機器人留皮偶發「放下後立即拿起」並卡住的問題。
 
 安裝與升級：
 
@@ -123,9 +99,6 @@ Instalación / actualización:
 Изменения в v1.0.0-beta.3 (публичная сборка):
 
 - Исправлена проблема, из-за которой повар №2 не выбрасывал второй набор муки и яиц.
-- (Эксперимент) Добавлено «хорошее меню для трёх игроков» — фиксированное подмножество оригинального меню. Подробности в разделе «О меню» во вложенном README.html.
-- Улучшена логика прерывания смены тарелки у повара №3: тарелка, поставленная в центр, в некоторых случаях больше не считается подставкой для кастрюли. Бот теперь ожидает, что игрок объединит тарелки, кроме случаев, когда тарелка уже поставлена и находится не в центре.
-- Исправлен редкий случай в игре на четверых, когда бот сразу же поднимал только что поставленную тарелку и зависал.
 
 Установка / обновление:
 
@@ -138,9 +111,6 @@ Instalación / actualización:
 v1.0.0-beta.3 の変更点（公開版）：
 
 - 2 番スロットが 2 セット目の小麦粉と卵を投げない問題を修正しました。
-- （実験）「三麻好メニュー」を追加しました。元のメニューの固定サブセットです。詳細は同梱の README.html の「メニューについて」を参照してください。
-- 3 番スロットの皿交換中断処理を改善しました。中央に置かれた皿が一部の状況で鍋の受け皿として扱われなくなりました。プレイヤーが皿を統合すると予測するようになりましたが、皿がすでに置かれており中央以外にある場合は例外です。
-- 4 人プレイで、ロボットが置いたばかりの皿をまれにすぐに拾い直して硬直する問題を修正しました。
 
 インストール／更新：
 
@@ -153,9 +123,6 @@ v1.0.0-beta.3 の変更点（公開版）：
 Zmiany w v1.0.0-beta.3 (publiczna wersja):
 
 - Naprawiono problem, przez który stanowisko 2 nie wyrzucało drugiego zestawu mąki i jajek.
-- (Eksperymentalnie) Dodano „dobry menu dla 3 graczy” — stały podzbiór oryginalnego menu. Szczegóły w sekcji „O menu” w dołączonym README.html.
-- Ulepszono logikę przerywania zmiany talerza dla stanowiska 3: w niektórych przypadkach talerz położony na środku nie jest już traktowany jako podstawka pod garnek. Bot przewiduje teraz, że gracz połączy talerze, chyba że talerz został już odłożony i nie leży na środku.
-- Naprawiono rzadki przypadek w grze czteroosobowej, gdy bot natychmiast podnosił właśnie odłożony talerz i zatykał się.
 
 Instalacja / aktualizacja:
 
@@ -168,9 +135,6 @@ Instalacja / aktualizacja:
 Alterações em v1.0.0-beta.3 (versão pública):
 
 - Corrigido um problema em que o lugar 2 não jogava o segundo conjunto de farinha e ovos.
-- (Experimental) Adicionado o "bom menu para 3 jogadores", um subconjunto fixo do menu original. Veja "Sobre os menus" no README.html incluído.
-- Melhorada a lógica de interrupção da troca de prato do lugar 3: em alguns casos, um prato colocado no centro deixa de ser tratado como suporte da panela. O bot agora antecipa que o jogador vai juntar os pratos, exceto quando um prato já foi colocado e não está no centro.
-- Corrigido um caso raro em partidas com 4 jogadores em que o bot pegava de volta um prato que acabara de colocar e travava.
 
 Instalação / atualização:
 
